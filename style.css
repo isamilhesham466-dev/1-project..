@@ -906,6 +906,7 @@ display: flex;
 flex-direction: column;
 align-items: center;
 gap: 20px;
+
     
 }
 
@@ -957,7 +958,39 @@ align-items: center;
 flex-wrap: wrap;
 gap: 30px;
 
+
 }
+
+
+/* PREMIUM CARDS SCROLL ANIMATION */
+
+@supports (animation-timeline: view()) {
+
+    .premium .container .card {
+        animation: cardSlide linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 100%;
+        animation-duration: 1s;
+
+    }
+
+}
+
+@keyframes cardSlide {
+
+    from {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+
+}
+
+
 
 .premium .container .card{
 width: calc((100% - 60px) / 3 );
@@ -2735,12 +2768,17 @@ img {
 
     .c {
         width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 
     .c img {
         display: block;
-        width: 100%;
-        margin: 0;
+        width: 70%;
+        max-width: 100%;
+        margin-left: 0;
+        border-radius: 25px;
     }
 
     /* Testimonials */
@@ -2933,12 +2971,15 @@ MOBILE DEVICES
 
     /* Car */
 
-    .car {
-        padding: 50px 0;
+
+
+    .c {
+        width: 100%;
     }
 
-    .car img {
-        width: 95%;
+    .c img {
+        width: 100%;
+        margin-left: 0;
     }
 
     /* Premium */
@@ -3189,6 +3230,101 @@ MOBILE DEVICES
     }
 
 }
+
+
+/* ================================= */
+/* IMPROVED CARD ANIMATIONS */
+/* ================================= */
+
+/* Premium cards */
+.premium .container .card {
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.premium .container .card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(232, 2, 30, 0.25);
+}
+
+/* Card images */
+.premium .container .card-body img {
+    transition: transform 0.6s ease;
+}
+
+.premium .container .card:hover .card-body img {
+    transform: scale(1.08);
+}
+
+/* Card overlay */
+.premium .container .card .card-layout {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.5s ease,
+                transform 0.5s ease;
+}
+
+.premium .container .card:hover .card-layout,
+.premium .container .card:focus-within .card-layout {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Testimonials cards */
+.review-card {
+    transition: transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--main-color);
+    box-shadow: 0 12px 30px rgba(232, 2, 30, 0.15);
+}
+
+/* Why choose us cards */
+.choose-box > div {
+    transition: transform 0.4s ease,
+                background 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.choose-box > div:hover {
+    transform: translateY(-10px);
+    background: #292929;
+    box-shadow: 0 12px 25px rgba(232, 2, 30, 0.15);
+}
+
+/* Gallery cards */
+.gallery-item {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(232, 2, 30, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .premium .container .card,
+    .premium .container .card *,
+    .review-card,
+    .choose-box > div,
+    .gallery-item,
+    .gallery-item img {
+        animation: none;
+        transition: none;
+    }
+}
+
+
+
 
 html,
 body {
