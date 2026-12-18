@@ -6,13 +6,12 @@ box-sizing: border-box;
 }
 :root {
 
---main-font: "Manrope";
---sec-font: "Oxanium";
+--main-font: "Manrope", sans-serif;
+--sec-font: "Oxanium", sans-serif;
 --main-color: #e8021e;
 --black-color-1: #121212;
 --black-color-2: #222222;
 --white-color: white;
-
 
 
 }
@@ -20,8 +19,9 @@ box-sizing: border-box;
 @font-face {
     font-family: 'Oxanium';
     src: url('./Oxanium-VariableFont_wght.ttf');
+    font-weight: 200 800;
+    font-display: swap;
 }
-
 
 
 html {
@@ -31,10 +31,7 @@ html {
 }
 
 body {
-
-height: 5000px;
-
-
+    font-family: var(--main-font);
 }
 
     ::-webkit-scrollbar {
@@ -75,8 +72,6 @@ text-transform: capitalize;
 font-weight: 600;
 font-size: 14px;
 font-family: var(--main-font);
-
-
 
 
 }
@@ -153,7 +148,7 @@ left: 0;
 padding: 15px 0;
 z-index: 99;
 animation: nav-animation forwards linear;
-animation-timeline: scroll();
+animation-timeline: scroll(root);
 
 }
 
@@ -208,7 +203,7 @@ nav .container > ul{
 }
 
 @media screen and (max-width: 1025px) {
-    header .container{
+    header {
         display: none;
     }
 }
@@ -247,7 +242,6 @@ nav .container ul li .drop-down{
     box-shadow: 1px 1px gray , 
     -1px -1px gray;
     transform: scaleY(0);
-    transition: 0.5;
     transform-origin: top;
     opacity: 0;
     pointer-events: none;
@@ -264,7 +258,7 @@ pointer-events: auto;
 
 nav .container ul li .drop-down .item{
 padding: 10px;
-box-sizing: 0 1px grey;
+box-shadow: 0 1px grey;
 font-size: 14px;
 text-transform: capitalize;
 cursor: pointer;
@@ -305,7 +299,6 @@ overflow: hidden;
 }
 
 .btn span {
-
 
 
 }
@@ -362,7 +355,7 @@ nav .actions .side-menu-btn span{
     height: 3px;
     background: white;
     display: inline-block;
-    transition: 0.5 ease;
+    transition: width 0.3s ease;
     
 
 } 
@@ -728,7 +721,6 @@ width: 50%;
 border-radius: 15px;
 
 
-
 }
 
 .about .container .images img:nth-last-of-type(2){
@@ -846,7 +838,7 @@ display: flex;
 justify-content: center;
 align-items: center;
 padding: 100px 0;
-background: linear-gradient(to top, rgba(17, 17, 17, 0.7)) , url(.//3-1-1.webp) center no-repeat fixed;
+background: linear-gradient(rgba(17, 17, 17, 0.7), rgba(17, 17, 17, 0.7)) , url(.//3-1-1.webp) center no-repeat fixed;
 background-size: cover;
 box-shadow: inset 0 80px 80px black;
 }
@@ -876,7 +868,7 @@ z-index: 999;
 transform: translateY(calc(100% + 20px));
 opacity: 0;
 animation: to-top linear forwards;
-animation-timeline: scroll();
+animation-timeline: scroll(root);
 }
 
 
@@ -991,6 +983,9 @@ gap: 30px;
 }
 
 
+.premium .container .card:focus-visible{
+    outline: 2px solid var(--main-color);
+}
 
 .premium .container .card{
 width: calc((100% - 60px) / 3 );
@@ -1052,7 +1047,8 @@ transform: translateY(50%);
 transition: 0.5s;
 
 }
-.premium .container .card:hover .card-layout{
+.premium .container .card:hover .card-layout,
+.premium .container .card:focus-within .card-layout{
     opacity: 1;
     transform: translateY(0);
 }
@@ -1101,9 +1097,6 @@ width: 60%;
 
 
 /* premium end */
-
-
-
 
 
 /* ============================= */
@@ -1172,8 +1165,6 @@ width: 60%;
 }
 
 
-
-
 .c {
     
 
@@ -1186,121 +1177,10 @@ width: 60%;
     border-radius: 25px;
 }
 
-
-.section .r-car{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    width: 75%;
-
-
-}
-
-
 /* gallery filter */
 
-.results-gallery {
-    width: 100%;
-}
-
-.results-gallery input {
-    display: none;
-}
-
-.filter-buttons {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    margin-bottom: 35px;
-}
-
-.filter-buttons label {
-    padding: 12px 25px;
-    border: 1px solid #444;
-    color: #aaa;
-    cursor: pointer;
-    border-radius: 4px;
-    transition: 0.3s;
-    text-transform: capitalize;
-}
-
-.filter-buttons label:hover {
-    border-color: var(--main-color);
-    color: white;
-}
-
-#all:checked ~ .filter-buttons label[for="all"],
-#exterior:checked ~ .filter-buttons label[for="exterior"],
-#interior:checked ~ .filter-buttons label[for="interior"],
-#protection:checked ~ .filter-buttons label[for="protection"] {
-    background: var(--main-color);
-    color: white;
-    border-color: var(--main-color);
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.gallery-item {
-    position: relative;
-    overflow: hidden;
-    height: 280px;
-    border-radius: 10px;
-    transition: 0.4s;
-}
-
-.gallery-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    transition: 0.5s;
-}
-
-.gallery-item:hover img {
-    transform: scale(1.1);
-}
-
-.gallery-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.65);
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    padding: 25px;
-    opacity: 0;
-    transition: 0.4s;
-}
-
-.gallery-item:hover .gallery-overlay {
-    opacity: 1;
-}
-
-.gallery-overlay span {
-    font-size: 18px;
-    font-weight: 700;
-}
-
-.gallery-overlay i {
-    background: var(--main-color);
-    padding: 13px;
-    border-radius: 50%;
-}
 
 /* CSS-only filtering */
-
-#exterior:checked ~ .gallery .gallery-item:not(.exterior-item),
-#interior:checked ~ .gallery .gallery-item:not(.interior-item),
-#protection:checked ~ .gallery .gallery-item:not(.protection-item) {
-    display: none;
-}
 
 
 /* ============================= */
@@ -1425,175 +1305,7 @@ width: 60%;
 }
 
 
-
 /* Choose end */
-
-/* Appointment Section */
-
-.appointment {
-    background:
-    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
-    url(".//c1-2048x767.webp");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    height: 500px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    color: white;
-}
-
-.appointment .container {
-    width: 65%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.appointment h2 {
-    font-family: var(--sec-font);
-    font-size: 28px;
-    margin: 0;
-}
-
-
-/* Why Choose Section */
-
-.choose {
-    background: var(--black-color-1);
-    color: white;
-    padding: 100px 0;
-}
-
-.choose .container {
-    width: 75%;
-    margin: auto;
-}
-
-
-/* Title */
-
-.choose-title {
-    text-align: center;
-    width: 55%;
-    margin: 0 auto 25px;
-}
-
-.choose-title > span {
-    position: relative;
-    display: inline-block;
-    text-transform: uppercase;
-    font-family: var(--sec-font);
-    letter-spacing: 5px;
-    font-size: 13px;
-    padding: 10px 0;
-}
-
-.choose-title > span::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 50%;
-    height: 1px;
-    background: var(--main-color);
-}
-
-.choose-title > span::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 50%;
-    height: 1px;
-    background: var(--main-color);
-}
-
-.choose-title h2 {
-    font-family: var(--sec-font);
-    font-size: 40px;
-    margin: 15px 0;
-}
-
-.choose-title p {
-    color: #999;
-    font-size: 15px;
-    line-height: 1.8;
-}
-
-
-/* Cards */
-
-.choose-box {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.choose-box > div {
-    background: #222;
-    padding: 30px 35px;
-    border-radius: 10px;
-    width: calc((100% - 60px) / 4);
-}
-
-.choose-box h3 {
-    font-family: var(--sec-font);
-    font-size: 18px;
-    margin: 0 0 15px;
-}
-
-.choose-box p {
-    color: #999;
-    font-size: 15px;
-    line-height: 1.7;
-    margin: 0;
-}
-@media (max-width: 900px) {
-
-    .choose-box {
-        flex-wrap: wrap;
-    }
-
-    .choose-box > div {
-        width: calc((100% - 20px) / 2);
-        box-sizing: border-box;
-    }
-
-    .choose-title {
-        width: 80%;
-    }
-
-}
-
-@media (max-width: 600px) {
-
-    .appointment .container {
-        flex-direction: column;
-        gap: 20px;
-        text-align: center;
-    }
-
-    .choose-box > div {
-        width: 100%;
-    }
-
-    .choose-title {
-        width: 100%;
-    }
-
-    .choose-title h2 {
-        font-size: 30px;
-    }
-
-}
-
-
 
 /* ============================= */
 /* APPOINTMENT SECTION */
@@ -1604,6 +1316,9 @@ width: 60%;
     color: white;
     padding: 40px 0;
     height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .appointment .container {
@@ -1932,8 +1647,6 @@ width: 60%;
 }
 
 
-
-
 @media (max-width: 768px) {
 
     .gg {
@@ -1952,8 +1665,6 @@ width: 60%;
     }
 
 }
-
-
 
 
 /* ============================= */
@@ -2131,13 +1842,6 @@ footer {
         font-size: 38px;
     }
 
-    .choose-us {
-        gap: 35px;
-    }
-
-    .choose-info > h2 {
-        font-size: 35px;
-    }
 
 }
 
@@ -2244,18 +1948,6 @@ footer {
         width: calc((100% - 25px) / 2);
     }
 
-    .choose-us {
-        flex-direction: column;
-    }
-
-    .choose-images,
-    .choose-info {
-        width: 100%;
-    }
-
-    .gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
 
     .instagram-gallery {
         grid-template-columns: repeat(3, 1fr);
@@ -2272,23 +1964,6 @@ footer {
 
 @media (max-width: 600px) {
 
-    .demo-bar {
-        padding: 10px 5%;
-    }
-
-    .demo-content > span {
-        font-size: 11px;
-    }
-
-    .demo-content > span i {
-        font-size: 15px;
-    }
-
-    .buy-btn {
-        padding: 9px 10px;
-        font-size: 10px;
-        gap: 5px;
-    }
 
     header {
         top: 40px;
@@ -2491,39 +2166,6 @@ footer {
         font-size: 14px;
     }
 
-    .before-after {
-        width: 100%;
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .result-img {
-        width: 100%;
-        height: 280px;
-    }
-
-    .filter-buttons {
-        gap: 8px;
-    }
-
-    .filter-buttons label {
-        padding: 9px 13px;
-        font-size: 12px;
-    }
-
-    .gallery {
-        grid-template-columns: 1fr;
-        gap: 15px;
-    }
-
-    .gallery-item {
-        height: 260px;
-    }
-
-    .gallery-overlay {
-        opacity: 1;
-    }
-
 
     /* testimonials */
 
@@ -2550,44 +2192,11 @@ footer {
         background-attachment: scroll;
     }
 
-    .appointment-content > span {
-        font-size: 11px;
-        letter-spacing: 3px;
-    }
 
-    .appointment-content h2 {
-        font-size: 34px;
-    }
+/* why choose us */
 
-    .appointment-content p {
-        font-size: 14px;
-    }
+    
 
-
-    /* why choose us */
-
-    .choose-us {
-        padding: 70px 5%;
-        gap: 55px;
-    }
-
-    .choose-images {
-        gap: 12px;
-    }
-
-    .choose-info > h2 {
-        font-size: 34px;
-    }
-
-    .choose-info > span {
-        font-size: 11px;
-        letter-spacing: 3px;
-    }
-
-    .choose-items {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
 
     /* faq */
 
@@ -2665,7 +2274,7 @@ img {
    TABLETS
 ===================================== */
 
-@media (max-width: 1024px) {
+@media (max-width: 1025px) {
 
     /* Navigation */
 
@@ -2972,7 +2581,6 @@ MOBILE DEVICES
     /* Car */
 
 
-
     .c {
         width: 100%;
     }
@@ -3230,8 +2838,6 @@ MOBILE DEVICES
     }
 
 }
-
-
 
 
 html,
