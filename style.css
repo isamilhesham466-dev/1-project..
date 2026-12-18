@@ -1,799 +1,2387 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style-mobile-fixed.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    
-    
-    <title>first project</title>
-</head>
-<body>
-<!-- header start -->
-<header>
-    <div class="container">
-        <div class="left">
-        <i class="fa-regular fa-bell"></i>
-        <p>Get 50% Discount for Auto Detail New Member</p>
-        </div>
-
-        <div class="rigth">
-            <div>
-                <i class="fa-solid fa-phone-volume"></i>
-                <p>call us +1800 9523 21395</p>
-            </div>
-
-            <div>
-                <i class="fa-regular fa-envelope"></i>
-                <p>Message us: support@autodetail.com</p>
-            </div>
-        </div>
-    </div>
-</header>
-<!-- header end -->
-
-<!-- nav start -->
-<nav>
-    <div class="container">
-
-        <div class="logo">
-        <img src=".//logo-white.webp" alt="">
-        </div>
-            <ul>
-                <li>
-                    <a href="#">home</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">HomePage1</div>
-                        <div class="item">HomePage2</div>
-                        <div class="item">HomePage3</div>
-                        <div class="item">HomePage4</div>
-                        <div class="item">HomePage5</div>
-                        <div class="item">HomePage6</div>
-                        <div class="item">HomePage7</div>
-                        <div class="item">HomePage8</div>
-                        <div class="item">HomePage9</div>
-                        <div class="item">HomePage10</div>
-                        <div class="item">HomePage11</div>
-                    </div>
-                </li>
-                <li>
-                    <a href="#">service</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">Service Style1</div>
-                        <div class="item">Service Style2</div>
-                        <div class="item">Service Style3</div>
-                        <div class="item">Service Single</div>
-                        <div class="item">Faq</div>
-                        
-                    </div>
-                </li>
-                <li>
-                    <a href="#">pages</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">About us</div>
-                        <div class="item">Gallery</div>
-                        <div class="item">Blog</div>
-                        <div class="item">Our Team</div>
-                        <div class="item">Career</div>
-                        <div class="item">Testimonials</div>
-                    </div>
-                </li>
-                <li>
-                    <a href="#">shop</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">Shop</div>
-                        <div class="item">Singel Shop</div>
-                        <div class="item">WishList</div>
-                    </div>
-                </li>
-                <li>
-                    <a href="#">listing</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">Listing</div>
-                        <div class="item">Car Listing</div>
-                    </div>
-                </li>
-                <li>
-                    <a href="#">gallery</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">Gallery Filter</div>
-                        <div class="item">Gallery Carousel</div>
-                        <div class="item">Gallery Slider</div>
-                    </div>
-                </li>
-                <li>
-                    <a href="#">workshop</a>
-                    <i class="fa-solid fa-angle-down"></i>
-
-                    <div class="drop-down">
-                        <div class="item">Location</div>
-                        <div class="item">Contact </div>
-                    </div>
-                </li>
-            </ul>
-
-            
-<div class="actions">
-    <button class="btn">
-        <span>make appointment</span>
-        <span>make appointment</span>
-    </button>
-
-<input type="checkbox" id="menu-toggle">
-
-<label for="menu-toggle" class="side-menu-btn">
-    <span></span>
-    <span></span>
-</label>
-
-
-
-    <div class="side-menu">
-
-        <div class="menu-head">
-            <div class="menu-logo">
-                <img src=".//logo-white.webp" alt="">
-            </div>
-
-            <label for="menu-toggle" class="close-icon">
-    <i class="fa-solid fa-xmark"></i>
-</label>
-        </div>
-
-        <div class="service">
-            <h4>Our Service</h4>
-
-            <ul>
-                <li>Exterior Hand Wash & Wax</li>
-                <li>Paint Correction</li>
-                <li>Interior Deep Cleaning</li>
-                <li>Ceramic Coating Protection</li>
-                <li>Engine Bay Detailing</li>
-                <li>Headlight Restoration</li>
-            </ul>
-        </div>
-
-        <div class="contact">
-            <h4>Contact Us</h4>
-
-            <ul>
-                <li>
-                    <i class="fa-regular fa-clock"></i>
-                    <span>Monday - Friday 08.00 - 18.00</span>
-                </li>
-
-                <li>
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>100 S Main St, New York,</span>
-                </li>
-
-                <li>
-                    <i class="fa-regular fa-envelope"></i>
-                    <span>contact@wastewise.com</span>
-                </li>
-            </ul>
-        </div>
-
-        <div class="about-us">
-            <h4>About Us</h4>
-
-            <p>At AutoDetail, we’re dedicated to providing professional, high-quality car detailing services. From routine hand washes to advanced ceramic coatings, we help keep your vehicle looking its best while preserving its value and protecting it from the elements.</p>
-
-            <div class="social">
-                <div><i class="fa-brands fa-facebook"></i></div>
-                <div><i class="fa-brands fa-twitter"></i></div>
-                <div><i class="fa-brands fa-youtube"></i></div>
-                <div><i class="fa-brands fa-instagram"></i></div>
-                <div><i class="fa-brands fa-whatsapp"></i></div>
-            </div>
-        </div>
-
-    </div>
-</div>
-</div>
-</nav>
-<!-- nav end -->
-
-
-
-
-<!-- hero start -->
-<section class="hero">
-
-    <div class="container">
-
-        <div>
-            <span>Car Detailing Service</span>
-            <h1>The Ultimate <b>Car Detailing</b> Service</h1>
-        </div>
-
-        <p>At AutoDetail, we deliver reliable, efficient detailing for personal cars and fleets, restoring showroom shine, extending vehicle life, and protecting your investment.</p>
-
-
-    </div>
-
-</section>
-<!-- hero end -->
-
-<!-- about start -->
-<section class="about">
-<div class="container">
-<div class="images">
-<img src=".//p1-759x1024.webp" alt="">
-<img src=".//p2-759x1024.webp" alt="">
-</div>
-
-<div class="info">
-<span>About Us</span>
-<h2>Restoring Lasting Shine, Inside and Out</h2>
-<p>At AutoDetail, we’re passionate about making every vehicle look its absolute best—inside and out. From restoring showroom-level gloss to deep-cleaning interiors, our expert team delivers flawless results with care and precision.</p>
-<button class="btn">
-<span>read me</span>
-<span>read me</span>
-</button>
-</div>
-
-</div>
-
-<div class="box">
-    <div>
-        <i class="fa-solid fa-briefcase"></i>
-        <b>65250 +</b>
-        <span>Hours of Works</span>
-    </div>
-
-    <div>
-        <i class="fa-solid fa-thumbs-up"></i>
-        <b>23160 +</b>
-        <span>Happy Customers</span>
-    </div>
-
-    <div>
-        <i class="fa-solid fa-users"></i>
-        <b>1500 +</b>
-        <span>Experienced Workers</span>
-    </div>
-
-    <div>
-        <i class="fa-solid fa-award"></i>
-        <b>20 +</b>
-        <span>Years of Experience</span>
-    </div>
-</div>
-</section>
-<!-- about end  -->
-
-<!-- car start -->
-<section class="car">
-<img src=".//c1-2048x767.webp" alt="">
-
-</section>
-<!-- car end -->
-
-<!-- to top-btn start -->
-<a href="#" class="to-top">
-    <i class="fa-solid fa-angles-up"></i>
-</a>
-<!-- to top-btn end -->
-
-<!-- premium start -->
-<section class="premium">
-<span>Welcome To AutoDetail</span>
-<h3>Premium Car Detailing</h3>
-<p>From deep interior cleaning to long-lasting ceramic coating, we restore and protect your vehicle with precision, care, and a commitment to perfection.</p>
-
-<div class="container">
-
-    <div class="card">
-            <div class="card-body">
-                <b>01</b>
-                <img src=".//1-3.webp" alt="">
-                <h3>Exterior Hand Wash & Wax</h3>
-            </div>
-            
-            <div class="card-layout">
-                <p>Gentle yet thorough hand wash using pH-balanced soaps, followed by premium wax to protect your paint and enhance shine. Keeps your car sparkling and protected from the elements.</p>
-                <button class="btn">
-                    <span>Read More</span>
-                    <span>Read More</span>
-                </button>
-            </div>
-    </div>
-    <div class="card">
-            <div class="card-body">
-                <b>02</b>
-                <img src=".//2-3.webp" alt="">
-                <h3>Exterior Hand Wash & Wax</h3>
-            </div>
-            
-            <div class="card-layout">
-                <p>Gentle yet thorough hand wash using pH-balanced soaps, followed by premium wax to protect your paint and enhance shine. Keeps your car sparkling and protected from the elements.</p>
-                <button class="btn">
-                    <span>Read More</span>
-                    <span>Read More</span>
-                </button>
-            </div>
-    </div>
-    <div class="card">
-            <div class="card-body">
-                <b>03</b>
-                <img src=".//5-3.webp" alt="">
-                <h3>Exterior Hand Wash & Wax</h3>
-            </div>
-            
-            <div class="card-layout">
-                <p>Gentle yet thorough hand wash using pH-balanced soaps, followed by premium wax to protect your paint and enhance shine. Keeps your car sparkling and protected from the elements.</p>
-                <button class="btn">
-                    <span>Read More</span>
-                    <span>Read More</span>
-                </button>
-            </div>
-    </div>
-    <div class="card">
-            <div class="card-body">
-                <b>04</b>
-                <img src=".//4-3.webp" alt="">
-                <h3>Exterior Hand Wash & Wax</h3>
-            </div>
-            
-            <div class="card-layout">
-                <p>Gentle yet thorough hand wash using pH-balanced soaps, followed by premium wax to protect your paint and enhance shine. Keeps your car sparkling and protected from the elements.</p>
-                <button class="btn">
-                    <span>Read More</span>
-                    <span>Read More</span>
-                </button>
-            </div>
-    </div>
-    <div class="card">
-            <div class="card-body">
-                <b>05</b>
-                <img src=".//3-4.webp" alt="">
-                <h3>Exterior Hand Wash & Wax</h3>
-            </div>
-            
-            <div class="card-layout">
-                <p>Gentle yet thorough hand wash using pH-balanced soaps, followed by premium wax to protect your paint and enhance shine. Keeps your car sparkling and protected from the elements.</p>
-                <button class="btn">
-                    <span>Read More</span>
-                    <span>Read More</span>
-                </button>
-            </div>
-    </div>
-    <div class="card">
-            <div class="card-body">
-                <b>06</b>
-                <img src=".//6-3.webp" alt="">
-                <h3>Exterior Hand Wash & Wax</h3>
-            </div>
-            
-            <div class="card-layout">
-                <p>Gentle yet thorough hand wash using pH-balanced soaps, followed by premium wax to protect your paint and enhance shine. Keeps your car sparkling and protected from the elements.</p>
-                <button class="btn">
-                    <span>Read More</span>
-                    <span>Read More</span>
-                </button>
-            </div>
-    </div>
-</div>
-    
-<div class="box">
-    <div>
-        <img src=".//1.webp" alt="">
-    </div>
-    <div>
-        <img src=".//2.webp" alt="">
-    </div>
-    <div>
-        <img src=".//3-1.webp" alt="">
-    </div>
-    <div>
-        <img src=".//4.webp" alt="">
-    </div>
-    <div>
-        <img src=".//5.webp" alt="">
-    </div>
-    <div>
-        <img src=".//6.webp" alt="">
-    </div>
-</div>
-</section>
-<!-- premium end -->
-
-
-<!-- real results start -->
-<section class="r-car">
-
-    <div class="section-title">
-        <span>Real Results</span>
-        <h2>Before & After: Complete Auto Transformations</h2>
-        <p>
-            See the dramatic difference our detailing services make.
-            Every detail counts, and the results speak for themselves.
-        </p>
-    </div>
-
-<div class="c">
-
-    <img src=".//1a.webp" alt="After">
-
-
-</div>
-
-
-</section>
-<!-- real results end -->
-
-
-<!-- testimonials start -->
-<section class="testimonials">
-
-
-    <div class="review-container">
-
-        <div class="review-card">
-            <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-            </div>
-
-            <p>
-                Interior deep clean was amazing! All the stains
-                and dirt are gone. My car looks brand new again.
-            </p>
-
-            <div class="review-person">
-                <img src=".//4-1.webp" alt="">
-                <div>
-                    <b>Frida Smith</b>
-                    <span>December 22, 2024</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="review-card">
-            <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-            </div>
-
-            <p>
-                My car looked brand new after their full detail
-                service. Great attention to detail and friendly staff.
-            </p>
-
-            <div class="review-person">
-                <img src=".//5-1.webp" alt="">
-                <div>
-                    <b>Jessica Lee</b>
-                    <span>December 22, 2024</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="review-card">
-            <div class="stars">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-            </div>
-
-            <p>
-                Super clean interior and spotless engine bay.
-                The team was fast, professional, and helpful.
-            </p>
-
-            <div class="review-person">
-                <img src=".//9-1.webp" alt="">
-                <div>
-                    <b>Michael Brown</b>
-                    <span>December 22, 2024</span>
-                </div>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-<!-- testimonials end -->
-
-
-<!-- Appointment Start -->
-<section class="appointment" id="contact">
-
-    <div class="container">
-
-        <h2>Want your car to shine like new again?</h2>
-
-        <button class="btn">
-            <span>Make Appointment</span>
-            <span>Make Appointment</span>
-        </button>
-
-    </div>
-
-</section>
-<!-- Appointment End -->
-
-
-<!--  Choose  Start -->
-<section class="choose">
-
-    <div class="container">
-
-        <div class="choose-title">
-
-            <span>Trusted & Affordable</span>
-
-            <h2>Why Choose Our Car<br> Detailing?</h2>
-
-            <p>
-                From deep interior cleaning to long-lasting ceramic coating,
-                we restore and protect your vehicle with precision, care,
-                and a commitment to perfection.
-            </p>
-
-        </div>
-
-
-        <div class="choose-box">
-
-            <div>
-                <h3>Expert Technicians</h3>
-
-                <p>
-                    Our detailers are skilled professionals with years of
-                    experience in car care.
-                </p>
-            </div>
-
-            <div>
-                <h3>Tailored Packages</h3>
-
-                <p>
-                    Detailing options customized to your car's condition
-                    and your preferences.
-                </p>
-            </div>
-
-            <div>
-                <h3>Affordable Pricing</h3>
-
-                <p>
-                    Competitive rates with no hidden fees — quality
-                    service that fits your budget.
-                </p>
-            </div>
-
-            <div>
-                <h3>Aftercare Support</h3>
-
-                <p>
-                    We provide post-service tips and care advice to keep
-                    your car looking sharp.
-                </p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-<!--  Choose  End -->
-
-
-<!-- carrrr start-->
-
-<div class="gg">    
-<img src=".//3-1-1.webp"  alt="">
-
-
-</div>
-
-<!-- carrrrr end-->
-
-
-<!-- faq start -->
-<section class="faq">
-
-    <div class="section-title">
-        <span>Everything You Need To Know</span>
-        <h2>Frequently Asked Questions</h2>
-    </div>
-
-    <div class="faq-container">
-
-        <details>
-            <summary>What is car detailing?
-                <i class="fa-solid fa-plus"></i>
-            </summary>
-            <p>
-                Car detailing is a deep cleaning and restoration process
-                that improves the appearance and protection of your vehicle.
-            </p>
-        </details>
-
-        <details>
-            <summary>How often should I get my car detailed?
-                <i class="fa-solid fa-plus"></i>
-            </summary>
-            <p>
-                Most vehicles benefit from professional detailing
-                every three to six months, depending on usage and condition.
-            </p>
-        </details>
-
-        <details>
-            <summary>What's included in a full detailing service?
-                <i class="fa-solid fa-plus"></i>
-            </summary>
-            <p>
-                It can include exterior washing, interior cleaning,
-                paint treatment, polishing, and protective coatings.
-            </p>
-        </details>
-
-        <details>
-            <summary>Will detailing remove scratches and stains?
-                <i class="fa-solid fa-plus"></i>
-            </summary>
-            <p>
-                Many surface imperfections can be improved through
-                polishing and paint correction. Deep scratches may remain.
-            </p>
-        </details>
-
-        <details>
-            <summary>How long does a detailing session take?
-                <i class="fa-solid fa-plus"></i>
-            </summary>
-            <p>
-                Depending on the vehicle and selected package,
-                detailing can take a few hours or a full day.
-            </p>
-        </details>
-
-    </div>
-
-</section>
-<!-- faq end -->
-
-
-<!-- instagram start -->
-<section class="instagram">
-
-    <div class="section-title">
-        <span>Follow Our Journey</span>
-        <h2>Our Instagram</h2>
-        <p>@autodetail_works</p>
-    </div>
-
-    <div class="instagram-gallery">
-
-        <a href="#contact">
-            <img src=".//1-2-300x300.webp" alt="">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="#contact">
-            <img src=".//4-2-300x300.webp" alt="">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="#contact">
-            <img src=".//5-2-300x300.webp" alt="">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="#contact">
-            <img src=".//7-1-300x300.webp" alt="">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="#contact">
-            <img src=".//8-2-300x300.webp" alt="">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="#contact">
-            <img src=".//3-3-300x300.webp" alt="">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-    </div>
-
-</section> 
-<!-- instagram end -->
-
-
-<!-- footer start -->
-<footer>
-
-    <div class="footer-container">
-
-        <div class="footer-about">
-            <img src=".//logo-white.webp" alt="AutoDetail">
-
-            <p>
-                At AutoDetail, we're dedicated to providing
-                professional, high-quality car detailing services.
-                Keeping your vehicle looking its best.
-            </p>
-
-            <div class="footer-social">
-                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-brands fa-youtube"></i></a>
-            </div>
-        </div>
-
-        <div class="footer-links">
-            <h3>Quick Links</h3>
-            <a href="#">Home</a>
-            <a href="#">About Us</a>
-            <a href="#">Our Services</a>
-            <a href="#">Gallery</a>
-            <a href="#">Contact</a>
-        </div>
-
-        <div class="footer-links">
-            <h3>Our Services</h3>
-            <a href="#">Exterior Hand Wash</a>
-            <a href="#">Interior Cleaning</a>
-            <a href="#">Paint Correction</a>
-            <a href="#">Ceramic Coating</a>
-            <a href="#">Engine Detailing</a>
-        </div>
-
-        <div class="footer-contact">
-            <h3>Contact Us</h3>
-
-            <p>
-                <i class="fa-solid fa-location-dot"></i>
-                100 S Main St, New York
-            </p>
-
-            <p>
-                <i class="fa-solid fa-phone"></i>
-                +1800 9523 21395
-            </p>
-
-            <p>
-                <i class="fa-regular fa-envelope"></i>
-                support@autodetail.com
-            </p>
-        </div>
-
-    </div>
-
-    <div class="copyright">
-        <p>© 2026 AutoDetail. All Rights Reserved.</p>
-        <span>Designed With Care.</span>
-    </div>
-
-</footer>
-<!-- footer end -->
-
-</body>
-</html>
+
+/* testimonials start */
+
+.testimonials {
+    background: var(--black-color-2);
+    padding: 100px 7.5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.review-container {
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.review-card {
+    background: var(--black-color-1);
+    padding: 35px;
+    border-radius: 15px;
+    width: calc((100% - 60px) / 3);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.review-card .stars {
+    color: #ffc107;
+    display: flex;
+    gap: 5px;
+}
+
+.review-card p {
+    line-height: 1.8;
+    color: #aaa;
+    font-size: 16px;
+}
+
+.review-person {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.review-person img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-person div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.review-person b {
+    color: white;
+}
+
+.review-person span {
+    color: #999;
+    font-size: 13px;
+}
+
+/* testimonials end */
+
+
+/* appointment start */
+
+.appointment {
+    background: var(--main-color);
+    padding: 80px 7.5%;
+    color: white;
+}
+
+.appointment .container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.appointment h2 {
+    font-family: var(--sec-font);
+    font-size: 40px;
+}
+
+.appointment .btn {
+    background: var(--black-color-1);
+}
+
+/* appointment end */
+
+
+/* choose start */
+
+.choose {
+    background: var(--black-color-1);
+    color: white;
+    padding: 100px 7.5%;
+}
+
+.choose .container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.choose-title {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.choose-title span {
+    color: var(--main-color);
+    font-family: var(--sec-font);
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.choose-title h2 {
+    font-family: var(--sec-font);
+    font-size: 45px;
+}
+
+.choose-title p {
+    color: #999;
+    line-height: 1.8;
+}
+
+.choose-box {
+    width: 55%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.choose-box div {
+    padding: 25px;
+    background: var(--black-color-2);
+    border-radius: 10px;
+}
+
+.choose-box h3 {
+    font-family: var(--sec-font);
+    margin-bottom: 15px;
+}
+
+.choose-box p {
+    color: #999;
+    line-height: 1.7;
+}
+
+/* choose end */
+
+
+/* gg image start */
+
+.gg {
+    width: 100%;
+    background: var(--black-color-2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gg img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* gg image end */
+
+
+/* faq start */
+
+.faq {
+    background: var(--black-color-1);
+    color: white;
+    padding: 100px 7.5%;
+}
+
+.faq .section-title {
+    text-align: center;
+    width: 70%;
+    margin: 0 auto 50px;
+}
+
+.faq .section-title h2 {
+    font-size: 45px;
+}
+
+.faq-container {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-container details {
+    background: var(--black-color-2);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.faq-container summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.faq-container summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-container summary i {
+    color: var(--main-color);
+    transition: 0.3s;
+}
+
+.faq-container details[open] summary i {
+    transform: rotate(45deg);
+}
+
+.faq-container details p {
+    color: #999;
+    line-height: 1.8;
+    padding-top: 20px;
+}
+
+/* faq end */
+
+
+/* instagram start */
+
+.instagram {
+    background: var(--black-color-2);
+    color: white;
+    padding: 100px 0;
+}
+
+.instagram .section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.instagram .section-title p {
+    color: var(--main-color);
+    margin-top: 10px;
+}
+
+.instagram-gallery {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+}
+
+.instagram-gallery a {
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+
+.instagram-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.instagram-gallery a:hover img {
+    transform: scale(1.1);
+}
+
+.instagram-gallery a i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 30px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.instagram-gallery a:hover i {
+    opacity: 1;
+}
+
+/* instagram end */
+
+
+/* footer start */
+
+footer {
+    background: #080808;
+    color: white;
+    padding: 70px 7.5% 20px;
+    font-family: var(--main-font);
+}
+
+.footer-container {
+    width: 85%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 50px;
+    padding-bottom: 50px;
+}
+
+.footer-about img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    color: #999;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-social a {
+    width: 38px;
+    height: 38px;
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: var(--main-color);
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-family: var(--sec-font);
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.footer-links a {
+    color: #999;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--main-color);
+}
+
+.footer-contact p {
+    color: #999;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.7;
+}
+
+.footer-contact i {
+    color: var(--main-color);
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #999;
+    font-size: 14px;
+}
+
+/* footer end */
+
+/* ============================= */
+/* TESTIMONIALS */
+/* ============================= */
+
+.testimonials {
+    background: var(--black-color-2);
+    color: white;
+    padding: 100px 7.5%;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.review-card {
+    width: calc((100% - 50px) / 3);
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 30px;
+    transition: 0.4s;
+}
+
+.review-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--main-color);
+}
+
+.stars {
+    color: #ffbd35;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 5px;
+}
+
+.review-card > p {
+    color: #aaa;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.review-person {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.review-person img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.review-person div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.review-person b {
+    font-size: 16px;
+}
+
+.review-person span {
+    color: #888;
+    font-size: 12px;
+}
+
+/* Choose start */
+.section-title {
+    width: 60%;
+    margin: auto;
+}
+
+.section-title > span {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    font-family: var(--sec-font);
+    letter-spacing: 5px;
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+.section-title > span::before {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background: var(--main-color);
+    left: 0;
+    bottom: 0;
+}
+
+.section-title > span::after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background: var(--main-color);
+    right: 0;
+    top: 0;
+}
+
+.section-title h2 {
+    font-family: var(--sec-font);
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.section-title p {
+    color: #999;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Choose end */
+
+/* Appointment Section */
+
+.appointment {
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url(".//c1-2048x767.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 500px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.appointment .container {
+    width: 65%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.appointment h2 {
+    font-family: var(--sec-font);
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Why Choose Section */
+
+.choose {
+    background: var(--black-color-1);
+    color: white;
+    padding: 100px 0;
+}
+
+.choose .container {
+    width: 75%;
+    margin: auto;
+}
+
+/* Title */
+
+.choose-title {
+    text-align: center;
+    width: 55%;
+    margin: 0 auto 25px;
+}
+
+.choose-title > span {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    font-family: var(--sec-font);
+    letter-spacing: 5px;
+    font-size: 13px;
+    padding: 10px 0;
+}
+
+.choose-title > span::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 1px;
+    background: var(--main-color);
+}
+
+.choose-title > span::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 1px;
+    background: var(--main-color);
+}
+
+.choose-title h2 {
+    font-family: var(--sec-font);
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.choose-title p {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Cards */
+
+.choose-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.choose-box > div {
+    background: #222;
+    padding: 30px 35px;
+    border-radius: 10px;
+    width: calc((100% - 60px) / 4);
+}
+
+.choose-box h3 {
+    font-family: var(--sec-font);
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+.choose-box p {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .choose-box {
+        flex-wrap: wrap;
+    }
+
+    .choose-box > div {
+        width: calc((100% - 20px) / 2);
+        box-sizing: border-box;
+    }
+
+    .choose-title {
+        width: 80%;
+    }
+}
+
+@media (max-width: 600px) {
+    .appointment .container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .choose-box > div {
+        width: 100%;
+    }
+
+    .choose-title {
+        width: 100%;
+    }
+
+    .choose-title h2 {
+        font-size: 30px;
+    }
+}
+
+/* ============================= */
+/* APPOINTMENT SECTION */
+/* ============================= */
+
+.appointment {
+    background: var(--main-color);
+    color: white;
+    padding: 40px 0;
+    height: 200px;
+}
+
+.appointment .container {
+    width: 75%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.appointment h2 {
+    font-family: var(--sec-font);
+    font-size: 28px;
+    margin: 0;
+}
+
+/* ============================= */
+/* WHY CHOOSE US SECTION */
+/* ============================= */
+
+.choose {
+    background: var(--black-color-1);
+    color: white;
+    padding: 100px 0;
+}
+
+.choose .container {
+    width: 75%;
+    margin: auto;
+}
+
+/* TITLE */
+
+.choose-title {
+    text-align: center;
+    width: 55%;
+    margin: 0 auto 30px;
+}
+
+.choose-title > span {
+    position: relative;
+    display: inline-block;
+    font-family: var(--sec-font);
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 10px 0;
+}
+
+.choose-title > span::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 2px;
+    background: var(--main-color);
+}
+
+.choose-title > span::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 2px;
+    background: var(--main-color);
+}
+
+.choose-title h2 {
+    font-family: var(--sec-font);
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.choose-title p {
+    color: #999;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* CARDS */
+
+.choose-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.choose-box > div {
+    background: #222;
+    padding: 30px 35px;
+    border-radius: 10px;
+    width: calc((100% - 60px) / 4);
+}
+
+.choose-box h3 {
+    font-family: var(--sec-font);
+    font-size: 18px;
+    margin: 0 0 15px;
+}
+
+.choose-box p {
+    color: #999;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 1000px) {
+    .choose .container {
+        width: 85%;
+    }
+
+    .choose-box {
+        flex-wrap: wrap;
+    }
+
+    .choose-box > div {
+        width: calc((100% - 20px) / 2);
+        box-sizing: border-box;
+    }
+
+    .choose-title {
+        width: 80%;
+    }
+}
+
+@media (max-width: 600px) {
+    .appointment .container {
+        width: 90%;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .appointment h2 {
+        font-size: 22px;
+    }
+
+    .choose {
+        padding: 70px 0;
+    }
+
+    .choose .container {
+        width: 90%;
+    }
+
+    .choose-title {
+        width: 100%;
+    }
+
+    .choose-title h2 {
+        font-size: 30px;
+    }
+
+    .choose-box {
+        flex-direction: column;
+    }
+
+    .choose-box > div {
+        width: 100%;
+    }
+}
+
+/* carrrr start */
+
+/* ============================= */
+/* CAR IMAGE */
+/* ============================= */
+
+.gg {
+    width: 100%;
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+    background: var(--black-color-1);
+}
+
+.gg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.gg::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--black-color-1)
+    );
+}
+
+/* ============================= */
+/* FAQ SECTION */
+/* ============================= */
+
+.faq {
+    width: 100%;
+    box-sizing: border-box;
+    background: var(--black-color-1);
+    color: white;
+    padding: 50px 7.5% 100px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+/* TITLE LEFT */
+
+.faq > .section-title {
+    width: 32%;
+    margin: 0;
+    flex-shrink: 0;
+    text-align: left;
+}
+
+.faq .section-title > span {
+    position: relative;
+    display: inline-block;
+    color: white;
+    font-family: var(--sec-font);
+    font-size: 12px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    padding: 10px 0;
+}
+
+.faq .section-title > span::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 2px;
+    background: var(--main-color);
+}
+
+.faq .section-title > span::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 2px;
+    background: var(--main-color);
+}
+
+.faq .section-title h2 {
+    color: white;
+    font-family: var(--sec-font);
+    font-size: 32px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+/* QUESTIONS RIGHT */
+
+.faq-container {
+    width: 50%;
+    flex-shrink: 0;
+}
+
+.faq-container details {
+    width: 100%;
+    box-sizing: border-box;
+    border-bottom: 1px solid #555;
+    padding: 15px 0;
+}
+
+.faq-container summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    list-style: none;
+    color: white;
+    font-family: var(--sec-font);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.faq-container summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-container summary i {
+    transition: transform 0.3s;
+}
+
+.faq-container details[open] summary i {
+    transform: rotate(180deg);
+}
+
+.faq-container details p {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 20px 0 5px;
+}
+
+/* ============================= */
+/* INSTAGRAM */
+/* ============================= */
+
+.instagram {
+    background: var(--black-color-1);
+    color: white;
+    padding: 90px 0;
+}
+
+.instagram-gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    margin-top: 45px;
+}
+
+.instagram-gallery a {
+    position: relative;
+    overflow: hidden;
+    height: 210px;
+}
+
+.instagram-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.instagram-gallery a:hover img {
+    transform: scale(1.1);
+}
+
+.instagram-gallery a > i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 30px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.instagram-gallery a:hover > i {
+    opacity: 1;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+footer {
+    background: #090909;
+    color: white;
+    padding: 80px 7.5% 20px;
+    font-family: var(--main-font);
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 45px;
+    padding-bottom: 60px;
+}
+
+.footer-about > img {
+    width: 190px;
+    margin-bottom: 25px;
+}
+
+.footer-about > p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-social a {
+    width: 38px;
+    height: 38px;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: var(--main-color);
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.footer-container h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    font-family: var(--sec-font);
+}
+
+.footer-links a {
+    color: #888;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--main-color);
+    padding-left: 5px;
+}
+
+.footer-contact p {
+    color: #888;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.7;
+}
+
+.footer-contact i {
+    color: var(--main-color);
+}
+
+.copyright {
+    border-top: 1px solid #292929;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* large tablets and small laptops */
+
+@media (max-width: 1100px) {
+
+    nav .container > ul {
+        gap: 15px;
+        font-size: 15px;
+    }
+
+    .hero .container {
+        width: 85%;
+    }
+
+    .hero .container div h1 {
+        font-size: 60px;
+    }
+
+    .about .container .info h2 {
+        font-size: 38px;
+    }
+
+    .choose-us {
+        gap: 35px;
+    }
+
+    .choose-info > h2 {
+        font-size: 35px;
+    }
+
+}
+
+
+/* tablets */
+
+@media (max-width: 900px) {
+
+    header .container {
+        width: 90%;
+    }
+
+    header .rigth {
+        gap: 15px;
+    }
+
+    nav .container {
+        width: 90%;
+    }
+
+    nav .container > ul {
+        display: none;
+    }
+
+    .hero {
+        height: 75vh;
+    }
+
+    .hero .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding-bottom: 40px;
+    }
+
+    .hero .container div h1 {
+        font-size: 55px;
+    }
+
+    .hero .container p {
+        width: 70%;
+        padding: 0;
+    }
+
+    .about .container {
+        width: 90%;
+        align-items: center;
+    }
+
+    .about .container .info {
+        padding-left: 30px;
+    }
+
+    .about .container .info h2 {
+        font-size: 32px;
+    }
+
+    .about .container .info p {
+        font-size: 15px;
+    }
+
+    .about .box {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 35px;
+    }
+
+    .about .box div {
+        width: calc(50% - 35px);
+    }
+
+    .premium .container {
+        width: 90%;
+    }
+
+    .premium .container .card {
+        width: calc((100% - 30px) / 2);
+    }
+
+    .premium > p {
+        width: 75%;
+    }
+
+    .premium .box {
+        width: 90%;
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+    .premium .box div {
+        width: calc((100% - 75px) / 3);
+    }
+
+    .section-title {
+        width: 85%;
+    }
+
+    .review-container {
+        flex-wrap: wrap;
+    }
+
+    .review-card {
+        width: calc((100% - 25px) / 2);
+    }
+
+    .choose-us {
+        flex-direction: column;
+    }
+
+    .choose-images,
+    .choose-info {
+        width: 100%;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .instagram-gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* mobile */
+
+@media (max-width: 600px) {
+
+    .demo-bar {
+        padding: 10px 5%;
+    }
+
+    .demo-content > span {
+        font-size: 11px;
+    }
+
+    .demo-content > span i {
+        font-size: 15px;
+    }
+
+    .buy-btn {
+        padding: 9px 10px;
+        font-size: 10px;
+        gap: 5px;
+    }
+
+    header {
+        top: 40px;
+        padding: 10px 0;
+    }
+
+    header .container {
+        justify-content: center;
+    }
+
+    header .left {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    header .rigth {
+        display: none;
+    }
+
+    nav {
+        top: 77px;
+    }
+
+    nav .container {
+        width: 90%;
+        align-items: center;
+    }
+
+    nav .logo img {
+        max-width: 150px;
+    }
+
+    nav .actions {
+        gap: 12px;
+    }
+
+    nav .actions .side-menu {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .side-menu .menu-logo img {
+        width: 160px;
+    }
+
+    .hero {
+        height: 75vh;
+        min-height: 550px;
+    }
+
+    .hero .container {
+        width: 90%;
+    }
+
+    .hero .container div span {
+        font-size: 11px;
+        letter-spacing: 5px;
+    }
+
+    .hero .container div h1 {
+        font-size: 42px;
+    }
+
+    .hero .container p {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .about {
+        padding: 60px 0;
+    }
+
+    .about .container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .about .container .images {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .about .container .info {
+        width: 100%;
+        padding: 0;
+    }
+
+    .about .container .info h2 {
+        font-size: 34px;
+    }
+
+    .about .box {
+        margin-top: 60px;
+        gap: 40px 10px;
+    }
+
+    .about .box div {
+        width: calc(50% - 10px);
+        padding: 0 5px;
+    }
+
+    .about .box div i {
+        font-size: 30px;
+    }
+
+    .about .box div b {
+        font-size: 27px;
+    }
+
+    .about .box div span {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .car {
+        padding: 70px 0;
+    }
+
+    .car img {
+        width: 95%;
+    }
+
+    .premium {
+        padding: 65px 0;
+    }
+
+    .premium > span {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .premium > h3 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .premium > p {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .premium .container {
+        width: 90%;
+        gap: 20px;
+    }
+
+    .premium .container .card {
+        width: 100%;
+    }
+
+    .premium .container .card-body h3 {
+        font-size: 20px;
+        white-space: normal;
+        width: 90%;
+        text-align: center;
+    }
+
+    .premium .container .card .card-layout {
+        padding: 20px;
+    }
+
+    .premium .container .card .card-layout p {
+        font-size: 13px;
+    }
+
+    .premium .box {
+        gap: 25px;
+    }
+
+    .premium .box div {
+        width: calc((100% - 50px) / 3);
+    }
+
+    .premium .box div img {
+        width: 85%;
+    }
+
+
+    /* real results */
+
+    .r-car {
+        padding: 70px 5%;
+        gap: 35px;
+    }
+
+    .section-title {
+        width: 100%;
+    }
+
+    .section-title > span {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .section-title p {
+        font-size: 14px;
+    }
+
+    .before-after {
+        width: 100%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .result-img {
+        width: 100%;
+        height: 280px;
+    }
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+    .filter-buttons label {
+        padding: 9px 13px;
+        font-size: 12px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery-item {
+        height: 260px;
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+    }
+
+
+    /* testimonials */
+
+    .testimonials,
+    .faq {
+        padding: 70px 5%;
+    }
+
+    .review-container {
+        flex-direction: column;
+        margin-top: 35px;
+    }
+
+    .review-card {
+        width: 100%;
+        padding: 25px;
+    }
+
+
+    /* appointment */
+
+    .appointment {
+        padding: 80px 5%;
+        background-attachment: scroll;
+    }
+
+    .appointment-content > span {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .appointment-content h2 {
+        font-size: 34px;
+    }
+
+    .appointment-content p {
+        font-size: 14px;
+    }
+
+
+    /* why choose us */
+
+    .choose-us {
+        padding: 70px 5%;
+        gap: 55px;
+    }
+
+    .choose-images {
+        gap: 12px;
+    }
+
+    .choose-info > h2 {
+        font-size: 34px;
+    }
+
+    .choose-info > span {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .choose-items {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* faq */
+
+    .faq-container {
+        margin-top: 35px;
+    }
+
+    .faq-container summary {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+    .faq-container details p {
+        padding: 0 18px 18px;
+    }
+
+
+    /* instagram */
+
+    .instagram {
+        padding: 70px 0;
+    }
+
+    .instagram-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .instagram-gallery a {
+        height: 170px;
+    }
+
+
+    /* footer */
+
+    footer {
+        padding: 60px 5% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .copyright {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+}
+
+
+/* =====================================
+   CLEAN RESPONSIVE DESIGN
+===================================== */
+
+/* General fixes */
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    height: auto;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 1024px) {
+
+    /* Navigation */
+
+    nav {
+        top: 0;
+        padding: 15px 0;
+        background: var(--black-color-1);
+    }
+
+    nav .container {
+        width: 90%;
+        align-items: center;
+    }
+
+    nav .container > ul {
+        display: none;
+    }
+
+    nav .actions {
+        gap: 15px;
+    }
+
+    nav .actions .side-menu {
+        width: 55%;
+    }
+
+    /* Hero */
+
+    .hero {
+        min-height: 550px;
+        height: 75vh;
+    }
+
+    .hero .container {
+        width: 90%;
+        gap: 30px;
+    }
+
+    .hero .container div h1 {
+        font-size: 55px;
+    }
+
+    .hero .container p {
+        width: 40%;
+        padding: 0;
+    }
+
+    /* About */
+
+    .about .container {
+        width: 90%;
+        gap: 30px;
+    }
+
+    .about .container .info {
+        padding-left: 15px;
+    }
+
+    .about .container .info h2 {
+        font-size: 35px;
+    }
+
+    .about .box {
+        width: 90%;
+    }
+
+    /* Premium */
+
+    .premium .container {
+        width: 90%;
+    }
+
+    .premium .container .card {
+        width: calc((100% - 30px) / 2);
+    }
+
+    .premium .box {
+        width: 90%;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+
+    .premium .box div {
+        width: calc((100% - 60px) / 3);
+    }
+
+    /* Real Results */
+
+    .r-car {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+        padding: 80px 5%;
+    }
+
+    .r-car .section-title {
+        width: 100%;
+    }
+
+    .c {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .c img {
+        display: block;
+        width: 70%;
+        max-width: 100%;
+        margin-left: 0;
+        border-radius: 25px;
+    }
+
+    /* Testimonials */
+
+    .review-container {
+        flex-wrap: wrap;
+    }
+
+    .review-card {
+        width: calc((100% - 25px) / 2);
+    }
+
+    /* Appointment */
+
+    .appointment .container {
+        width: 90%;
+    }
+
+    /* Choose */
+
+    .choose .container {
+        width: 90%;
+    }
+
+    .choose-box {
+        flex-wrap: wrap;
+    }
+
+    .choose-box > div {
+        width: calc((100% - 20px) / 2);
+    }
+
+    /* FAQ */
+
+    .faq {
+        gap: 35px;
+    }
+
+    .faq > .section-title {
+        width: 40%;
+    }
+
+    .faq-container {
+        width: 55%;
+    }
+
+    /* Footer */
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =====================================
+MOBILE DEVICES
+===================================== */
+
+@media (max-width: 600px) {
+
+    /* General */
+
+    section {
+        max-width: 100%;
+    }
+
+    /* Navigation */
+
+    nav {
+        top: 0;
+        padding: 12px 0;
+    }
+
+    nav .container {
+        width: 90%;
+    }
+
+    nav .logo img {
+        width: 130px;
+    }
+
+    nav .actions .btn {
+        display: none;
+    }
+
+    nav .actions .side-menu {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .side-menu .menu-logo img {
+        width: 150px;
+    }
+
+    /* Hero */
+
+    .hero {
+        height: 650px;
+        min-height: auto;
+    }
+
+    .hero .container {
+        width: 90%;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: end;
+        gap: 25px;
+        padding-bottom: 45px;
+    }
+
+    .hero .container div {
+        width: 100%;
+    }
+
+    .hero .container div span {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+    .hero .container div h1 {
+        font-size: clamp(35px, 10vw, 45px);
+        line-height: 1.2;
+    }
+
+    .hero .container p {
+        width: 100%;
+        font-size: 14px;
+        padding: 0;
+    }
+
+    /* About */
+
+    .about {
+        padding: 60px 0;
+    }
+
+    .about .container {
+        width: 90%;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about .container .images {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .about .container .images img {
+        width: calc(50% - 6px);
+    }
+
+    .about .container .info {
+        width: 100%;
+        padding: 0;
+    }
+
+    .about .container .info h2 {
+        font-size: 32px;
+    }
+
+    .about .container .info p {
+        font-size: 15px;
+    }
+
+    .about .box {
+        width: 90%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 10px;
+        margin-top: 50px;
+    }
+
+    .about .box div {
+        width: 100%;
+        padding: 0;
+    }
+
+    .about .box div i {
+        font-size: 28px;
+    }
+
+    .about .box div b {
+        font-size: 26px;
+    }
+
+    .about .box div span {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    /* Car */
+
+    .c {
+        width: 100%;
+    }
+
+    .c img {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* Premium */
+
+    .premium {
+        padding: 60px 0;
+    }
+
+    .premium > span {
+        font-size: 10px;
+        letter-spacing: 3px;
+        text-align: center;
+    }
+
+    .premium > h3 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .premium > p {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .premium .container {
+        width: 90%;
+        gap: 20px;
+    }
+
+    .premium .container .card {
+        width: 100%;
+    }
+
+    .premium .container .card-body h3 {
+        font-size: 19px;
+        width: 90%;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .premium .container .card .card-layout {
+        padding: 15px;
+    }
+
+    .premium .container .card .card-layout p {
+        font-size: 13px;
+    }
+
+    .premium .box {
+        width: 90%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px 15px;
+    }
+
+    .premium .box div {
+        width: 100%;
+    }
+
+    .premium .box div img {
+        width: 85%;
+    }
+
+    /* Real Results */
+
+    .r-car {
+        padding: 60px 5%;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .r-car .section-title {
+        width: 100%;
+        text-align: center;
+    }
+
+    .section-title > span {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .section-title p {
+        font-size: 14px;
+    }
+
+    .c {
+        width: 100%;
+    }
+
+    .c img {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    /* Testimonials */
+
+    .testimonials {
+        padding: 60px 5%;
+    }
+
+    .review-container {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 35px;
+    }
+
+    .review-card {
+        width: 100%;
+        padding: 22px;
+    }
+
+    /* Appointment */
+
+    .appointment {
+        height: auto;
+        padding: 60px 5%;
+    }
+
+    .appointment .container {
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .appointment h2 {
+        font-size: 25px;
+    }
+
+    /* Choose */
+
+    .choose {
+        padding: 60px 0;
+    }
+
+    .choose .container {
+        width: 90%;
+    }
+
+    .choose-title {
+        width: 100%;
+    }
+
+    .choose-title h2 {
+        font-size: 30px;
+    }
+
+    .choose-title p {
+        font-size: 14px;
+    }
+
+    .choose-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .choose-box > div {
+        width: 100%;
+        padding: 25px;
+    }
+
+    /* Car image */
+
+    .gg {
+        height: 220px;
+    }
+
+    /* FAQ */
+
+    .faq {
+        flex-direction: column;
+        gap: 25px;
+        padding: 60px 5%;
+    }
+
+    .faq > .section-title,
+    .faq-container {
+        width: 100%;
+    }
+
+    .faq .section-title h2 {
+        font-size: 28px;
+    }
+
+    .faq-container summary {
+        font-size: 13px;
+        gap: 15px;
+    }
+
+    .faq-container details p {
+        font-size: 13px;
+    }
+
+    /* Instagram */
+
+    .instagram {
+        padding: 60px 0;
+    }
+
+    .instagram-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 30px;
+    }
+
+    .instagram-gallery a {
+        height: 160px;
+    }
+
+    .instagram-gallery a > i {
+        opacity: 1;
+        font-size: 22px;
+    }
+
+    /* Footer */
+
+    footer {
+        padding: 55px 6% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-bottom: 35px;
+    }
+
+    .footer-about > img {
+        width: 160px;
+    }
+
+    .copyright {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    /* Back to top */
+
+    .to-top {
+        width: 38px;
+        height: 38px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+}
+
+
+/* ================================= */
+/* IMPROVED CARD ANIMATIONS */
+/* ================================= */
+
+/* Premium cards */
+.premium .container .card {
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.premium .container .card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(232, 2, 30, 0.25);
+}
+
+/* Card images */
+.premium .container .card-body img {
+    transition: transform 0.6s ease;
+}
+
+.premium .container .card:hover .card-body img {
+    transform: scale(1.08);
+}
+
+/* Card overlay */
+.premium .container .card .card-layout {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.5s ease,
+                transform 0.5s ease;
+}
+
+.premium .container .card:hover .card-layout,
+.premium .container .card:focus-within .card-layout {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Testimonials cards */
+.review-card {
+    transition: transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--main-color);
+    box-shadow: 0 12px 30px rgba(232, 2, 30, 0.15);
+}
+
+/* Why choose us cards */
+.choose-box > div {
+    transition: transform 0.4s ease,
+                background 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.choose-box > div:hover {
+    transform: translateY(-10px);
+    background: #292929;
+    box-shadow: 0 12px 25px rgba(232, 2, 30, 0.15);
+}
+
+/* Gallery cards */
+.gallery-item {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(232, 2, 30, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .premium .container .card,
+    .premium .container .card *,
+    .review-card,
+    .choose-box > div,
+    .gallery-item,
+    .gallery-item img {
+        animation: none;
+        transition: none;
+    }
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
